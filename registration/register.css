@@ -1,0 +1,47 @@
+.regTitle{
+    text-align: center;
+}
+
+.registerForm{
+    display: grid;
+    width: 400px;
+    margin-left: 300px;
+    gap: 10px;
+    border-radius: 5px;
+    input{
+        padding: 10px;
+        border-radius: 3px;
+    }
+}
+
+.formBtns{
+    margin-top: 20px;
+    text-align: center;
+}
+.btnEnter{
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.btnEnter:hover{
+    border: 1px solid blue;
+    background-color: white;
+    color: blue;
+}
+.btnCancel{
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.btnCancel:hover{
+    border: 1px solid red;
+    background-color: white;
+    color: red;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <title>Administration</title>
+</head>
+<body>
+        <h1 class="adminTitle"><span class="homeLink"><a class="homeLink" href="/home/home.html">Home</a></span>/Administration</h1>
+
+        <dialog class="dialogEdit">
+            <form class="formEdit">
+                <input type="text" placeholder="Image" name="img">
+                <input type="text" placeholder="Name" name="name">
+                <input type="text" placeholder="Price" name="price">
+                <input type="text" placeholder="Feature" name="feature">
+                <button type="submit" id="add">Edit</button>
+            </form>
+        </dialog>
+
+        <button class="btnAdd">Add</button>
+
+        
+        <dialog class="dialogAdd">
+            <form action="" class="formAdd">
+                <input type="file" placeholder="Image" name="img">
+                <input type="text" placeholder="Name" name="name">
+                <input type="text" placeholder="Price" name="price">
+                <input type="text" placeholder="Feature" name="feature">
+                <button type="submit" id="add">Add</button>
+            </form>
+        </dialog>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Feature</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody class="tbody">
+                
+            </tbody>
+        </table>
+
+
+        <script src="admin js/admin.js" type="module"></script>
+</body>
+</html>

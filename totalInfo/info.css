@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&display=swap');
+
+*{
+    margin: 0px;
+}
+.header{
+    height: 100px;
+    background-color: rgb(218, 218, 218);
+
+}
+.headerTitle{
+    padding: 10px;
+    padding-top: 35px;
+    margin-left: 30px;
+    font-family: sans-serif;
+    color: #235275;
+    cursor: pointer;
+}
+.container{
+    display: flex;
+    padding: 50px;
+}
+.imgCont{
+    width: 50%;
+}
+.productImg{
+    width: 100%;
+    height: 100%;
+}
+.infoCont{
+    width: 50%;
+    padding: 20px;
+}
+.prodName{
+    font-family: sans-serif;
+    color:#235275;
+}
+.prodBy{
+    font-family: Charm;
+    color: #23527580;
+}
+
+.priceCont{
+    display: flex;
+    justify-content: space-between;
+}
+.prodPrice{
+    margin-top: 20px;
+    color: #235275;
+    font-weight: 96px;
+}
+.color{
+    padding: 5px;
+    border-radius: 2px;
+    background-color: red;
+    margin-top: 20px;
+    width: 15px;
+    height: 15px;
+    
+}
+.infoText{
+    margin-top: 15px;
+    color: #235275;
+    font-family: sans-serif;
+    line-height: 20px;
+}
+.addToCart{
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    background-color: #BA5D2C;
+    color: white;
+    cursor: pointer;
+
+}
+.addToCart:hover{
+    background-color: white;
+    color: #BA5D2C;
+    border: 1px solid #BA5D2C;
+    transition: 0.2s;
+}
+
+.homeLink{
+    color: #235275;
+    text-decoration: none;
+}
+
+
